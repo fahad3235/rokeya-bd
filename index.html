@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rokeya BD - The Pioneer of Women's Education in Bengal</title>
+<meta name="description" content="Rokeya BD - offline bilingual guide to Begum Rokeya (1880-1932): life timeline, five works, the Ladyland of Sultana's Dream, her ideas, legacy and Rokeya Day, visit guide, glossary, and quiz.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker" data-i18n="heroKicker">The pioneer of women’s education in Bengal</p>
+    <h1 data-i18n="heroTitle">Rokeya BD</h1>
+    <p class="sub" data-i18n="heroSub">Begum Rokeya (9 December 1880 – 9 December 1932) — writer, educator, and organiser.</p>
+    <button class="btn lang" id="lang-btn">বাংলা</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="facts" aria-label="Key facts">
+    <div class="fact"><strong data-i18n="factRokeya">Begum Rokeya</strong><span data-i18n="factRokeyaSub">9 Dec 1880 – 9 Dec 1932</span></div>
+    <div class="fact"><strong data-i18n="factDream">Sultana’s Dream</strong><span data-i18n="factDreamSub">Published 1905</span></div>
+    <div class="fact"><strong data-i18n="factSchool">Sakhawat Memorial School</strong><span data-i18n="factSchoolSub">Opened 1 Oct 1909, 5 students</span></div>
+    <div class="fact"><strong data-i18n="factRank">BBC 2004: #6</strong><span data-i18n="factRankSub">Greatest Bengali of all time</span></div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab-btn active" data-tab="life" data-i18n="tabLife">Life</button>
+    <button class="tab-btn" data-tab="works" data-i18n="tabWorks">Works</button>
+    <button class="tab-btn" data-tab="ladyland" data-i18n="tabLadyland">Ladyland</button>
+    <button class="tab-btn" data-tab="ideas" data-i18n="tabIdeas">Ideas</button>
+    <button class="tab-btn" data-tab="legacy" data-i18n="tabLegacy">Legacy</button>
+    <button class="tab-btn" data-tab="visit" data-i18n="tabVisit">Visit</button>
+    <button class="tab-btn" data-tab="quiz" data-i18n="tabQuiz">Quiz</button>
+    <button class="tab-btn" data-tab="glossary" data-i18n="tabGlossary">Glossary</button>
+    <button class="tab-btn" data-tab="data" data-i18n="tabData">Data</button>
+  </nav>
+
+  <section class="tab-panel active" id="tab-life">
+    <h2 data-i18n="lifeTitle">The life of Rokeya</h2>
+    <p data-i18n="lifeIntro">From a girl kept behind purdah in Pairaband to the woman who presided over Bengal’s conferences on women’s education.</p>
+    <h3 data-i18n="timelineTitle">Timeline</h3>
+    <div class="controls">
+      <select id="tl-era" aria-label="Filter by era">
+        <option value="all" data-i18n="eraAll">All eras</option>
+        <option value="childhood" data-i18n="eraChildhood">Childhood</option>
+        <option value="writing" data-i18n="eraWriting">Writing</option>
+        <option value="school" data-i18n="eraSchool">School</option>
+        <option value="organising" data-i18n="eraOrganising">Organising</option>
+      </select>
+    </div>
+    <p id="timeline-count" class="count" aria-live="polite"></p>
+    <ol class="timeline" id="timeline-list"></ol>
+  </section>
+
+  <section class="tab-panel" id="tab-works">
+    <h2 data-i18n="worksTitle">Five works to know</h2>
+    <p data-i18n="worksIntro">Rokeya’s books — essays, a utopia, a novel, reports from real life, and her own Bangla translation.</p>
+    <div class="controls">
+      <input id="work-search" type="search" data-i18n-ph="searchPh" placeholder="Search works (English or Bangla)…" aria-label="Search works">
+      <select id="work-kind" aria-label="Filter by kind">
+        <option value="all" data-i18n="kindAll">All kinds</option>
+        <option value="essays" data-i18n="kindEssays">Essays</option>
+        <option value="story" data-i18n="kindStory">Story</option>
+        <option value="novel" data-i18n="kindNovel">Novel</option>
+        <option value="reports" data-i18n="kindReports">Reports</option>
+        <option value="translation" data-i18n="kindTranslation">Translation</option>
+      </select>
+      <label class="check-inline"><input type="checkbox" id="fav-only"> <span data-i18n="favOnly">Favourites only</span></label>
+    </div>
+    <p id="work-count" class="count" aria-live="polite"></p>
+    <div id="work-list" class="work-grid"></div>
+  </section>
+
+  <section class="tab-panel" id="tab-ladyland">
+    <h2 data-i18n="ladylandTitle">Ladyland — the country she imagined</h2>
+    <p data-i18n="ladylandIntro">In Sultana’s Dream (1905), Rokeya invents Ladyland: a country run by women, on science.</p>
+    <div id="ladyland-list" class="phil-grid"></div>
+    <h3 data-i18n="ladylandWhyTitle">Why it matters</h3>
+    <p data-i18n="ladylandWhy">Sultana’s Dream was written in 1905 — ten years before Charlotte Perkins Gilman’s Herland (1915).</p>
+  </section>
+
+  <section class="tab-panel" id="tab-ideas">
+    <h2 data-i18n="ideasTitle">Six ideas that carry Rokeya</h2>
+    <p data-i18n="ideasIntro">No direct quotations here — her arguments are paraphrased in plain language, so nothing is misquoted.</p>
+    <div id="ideas-list" class="phil-grid"></div>
+  </section>
+
+  <section class="tab-panel" id="tab-legacy">
+    <h2 data-i18n="legacyTitle">What she left behind</h2>
+    <p data-i18n="legacyIntro">Nine honours, places, and observances that carry Rokeya’s name.</p>
+    <div class="countdown-card">
+      <p class="countdown-label" data-i18n="nextRokeyaDay">Next Rokeya Day — 9 December</p>
+      <p class="countdown" id="countdown"></p>
+    </div>
+    <div id="legacy-list" class="gather-grid"></div>
+    <h3 data-i18n="dayChecklistTitle">Observe Rokeya Day — six things to do</h3>
+    <p id="day-progress" class="count"></p>
+    <div class="progress"><div id="day-fill" class="progress-fill"></div></div>
+    <div id="day-checklist-box" class="checklist"></div>
+  </section>
+
+  <section class="tab-panel" id="tab-visit">
+    <h2 data-i18n="visitTitle">Visit the places of Rokeya</h2>
+    <p data-i18n="visitIntro">Six places that carry her name, from her birthplace in Pairaband to her resting place in Sodepur.</p>
+    <p class="note strong" data-i18n="visitNote">This app lists NO opening hours, ticket prices, phone numbers, or timetables.</p>
+    <div id="place-list" class="gather-grid"></div>
+    <h3 data-i18n="visitChecklistTitle">Before you go</h3>
+    <p id="visit-progress" class="count"></p>
+    <div class="progress"><div id="visit-fill" class="progress-fill"></div></div>
+    <div id="visit-checklist-box" class="checklist"></div>
+    <h3 data-i18n="practicalTitle">Practical notes</h3>
+    <div class="practical">
+      <div class="p-card"><h4 data-i18n="practicalWhere">Where to start</h4><p data-i18n="practicalWhereText">Pairaband in Rangpur is where her story begins.</p></div>
+      <div class="p-card"><h4 data-i18n="practicalWhen">When</h4><p data-i18n="practicalWhenText">Rokeya Day is 9 December every year.</p></div>
+      <div class="p-card"><h4 data-i18n="practicalBest">Best time</h4><p data-i18n="practicalBestText">October to March — cool, dry weather.</p></div>
+      <div class="p-card"><h4 data-i18n="practicalEmergency">Emergency</h4><p data-i18n="practicalEmergencyText">National emergency number: 999.</p></div>
+    </div>
+  </section>
+
+  <section class="tab-panel" id="tab-quiz">
+    <h2 data-i18n="quizTitle">Test yourself — ten questions</h2>
+    <p data-i18n="quizIntro">Ten questions from the life, works, and legacy in this app.</p>
+    <p id="quiz-best" class="count"></p>
+    <div id="quiz-box"><button class="btn" id="quiz-start" data-i18n="quizStart">Start the quiz</button></div>
+  </section>
+
+  <section class="tab-panel" id="tab-glossary">
+    <h2 data-i18n="glossTitle">Rokeya words, explained</h2>
+    <p data-i18n="glossIntro">Ten words you will meet in her life and works.</p>
+    <div class="controls">
+      <input id="gloss-search" type="search" data-i18n-ph="glossSearchPh" placeholder="Search words…" aria-label="Search words">
+    </div>
+    <p id="gloss-count" class="count" aria-live="polite"></p>
+    <div id="gloss-list" class="gloss-grid"></div>
+  </section>
+
+  <section class="tab-panel" id="tab-data">
+    <h2 data-i18n="dataTitle">Your data</h2>
+    <p data-i18n="dataIntro">Everything you save lives only in this browser.</p>
+    <div class="data-actions">
+      <button class="btn" id="export-btn" data-i18n="dataExport">Export my data (JSON)</button>
+      <label class="btn file-label" for="import-file" data-i18n="dataImport">Import a backup</label>
+      <input type="file" id="import-file" accept="application/json" hidden>
+      <button class="btn danger" id="erase-btn" data-i18n="dataErase">Erase all my data</button>
+    </div>
+    <p id="data-msg" class="count" aria-live="polite"></p>
+    <h3 data-i18n="sourcesTitle">Sources &amp; honesty notes</h3>
+    <p data-i18n="sourcesText">Facts verified 4 Dec 2026.</p>
+  </section>
+
+  <footer>
+    <p data-i18n="footerNote">Rokeya BD — an offline guide.</p>
+  </footer>
+</main>
+
+<script src="js/logic.js"></script>
+<script src="js/data.js"></script>
+<script src="js/data2.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
